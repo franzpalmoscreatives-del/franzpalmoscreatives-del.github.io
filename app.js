@@ -25,7 +25,7 @@
     el.innerHTML = `<div class="poster"><img src="${thumb(v)}" alt=""><span class="big-play">▶</span></div>`;
     el.querySelector('.poster').onclick = () => { el.innerHTML = `<iframe src="${embed(v.id)}" allow="autoplay; fullscreen" allowfullscreen></iframe>`; };
   }
-  const featured = V.find(v => v.batch === 'B213') || V[0];
+  const featured = V.find(v => v.featured) || V[0];
   poster($('#featuredPlayer'), featured);
 
   // ---------- modal ----------

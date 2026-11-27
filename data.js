@@ -13,6 +13,7 @@ window.SITE = {
 window.CATEGORIES = ["AI Talking Heads", "AI Podcast", "AI Transformation", "AI Animation", "AI Drama & Story", "AI Product & B-roll", "AI Music Ads"];
 
 window.VIDEOS = [
+  { id: "131gpBrxQ2N5wH4T4a3MGkRlhyGSc4zhn", title: "Pixar-Style Ad 04", cat: "AI Animation", batch: "B263", featured: true },
   { id: "1CnhZ2DbXbFhuYxlcIuzwis953DXNJbwe", title: "Talking Head Ad 01", cat: "AI Talking Heads", batch: "B90" },
   { id: "1QLJeeocjBx7DSm-_HOoqzovqASCb3JU6", title: "Talking Head Ad 02", cat: "AI Talking Heads", batch: "B90" },
   { id: "1bjAEwGmiGP5v6Krldeqj3JZdSzvMgdNp", title: "Talking Head Ad 03", cat: "AI Talking Heads", batch: "B90" },
@@ -55,7 +56,6 @@ window.VIDEOS = [
   { id: "1bq8eU1rqAT7satbnaYHeTiVE1lEakaz6", title: "Pixar-Style Ad 01", cat: "AI Animation", batch: "B106" },
   { id: "1rRML51CxzbSrx87HNA4AxlFp_KPiUplM", title: "Pixar-Style Ad 02", cat: "AI Animation", batch: "B106" },
   { id: "1VUqkS1PLbp1hAbxsshJ42v2GtT1H8GwL", title: "Pixar-Style Ad 03", cat: "AI Animation", batch: "B106" },
-  { id: "131gpBrxQ2N5wH4T4a3MGkRlhyGSc4zhn", title: "Pixar-Style Ad 04", cat: "AI Animation", batch: "B263" },
   { id: "1qy3hER4qHZ3gNhn2Yg_frnNT4yPzAywe", title: "Pixar-Style Ad 05", cat: "AI Animation", batch: "B263" },
   { id: "19gfPlLCDbK7GRZQTirgPQcJ_NKDDl_7K", title: "Pixar-Style Ad 06", cat: "AI Animation", batch: "B263" },
   { id: "1UEUPeglrcNzcyrzuwnpLtXmMkc1Ix0R5", title: "AI Skeleton Ad 01", cat: "AI Animation", batch: "Skeleton" },
