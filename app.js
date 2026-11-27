@@ -2,7 +2,9 @@
   const S = window.SITE, V = window.VIDEOS, CATS = window.CATEGORIES;
   const $ = s => document.querySelector(s);
   const thumb = v => `assets/thumbs/${v.id}.jpg`;
-  const embed = id => `https://drive.google.com/file/d/${id}/preview`;
+  const player = v => v.src
+    ? `<video src="${v.src}" poster="assets/thumbs/${v.id}.jpg" controls autoplay playsinline></video>`
+    : `<iframe src="https://drive.google.com/file/d/${v.id}/preview" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
   // ---------- site text ----------
@@ -23,7 +25,7 @@
   // ---------- poster -> iframe ----------
   function poster(el, v) {
     el.innerHTML = `<div class="poster"><img src="${thumb(v)}" alt=""><span class="big-play">▶</span></div>`;
-    el.querySelector('.poster').onclick = () => { el.innerHTML = `<iframe src="${embed(v.id)}" allow="autoplay; fullscreen" allowfullscreen></iframe>`; };
+    el.querySelector('.poster').onclick = () => { el.innerHTML = player(v); };
   }
   const featured = V.find(v => v.featured) || V[0];
   poster($('#featuredPlayer'), featured);
@@ -31,7 +33,7 @@
   // ---------- modal ----------
   const modal = $('#modal');
   function open(v) {
-    $('#modalFrame').innerHTML = `<iframe src="${embed(v.id)}" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+    $("#modalFrame").innerHTML = player(v);
     $('#modalTitle').textContent = v.title;
     $('#modalCat').textContent = v.cat;
     modal.hidden = false; document.body.style.overflow = 'hidden';
@@ -61,9 +63,9 @@
   function list() {
     if (cat !== 'All') return V.filter(v => v.cat === cat);
     if (view === 'wall') return V;
-    // Orbit "All": one highlight per batch so the circle stays readable
-    const seen = new Set();
-    return V.filter(v => !seen.has(v.batch + v.cat) && seen.add(v.batch + v.cat));
+    // Orbit "All": the first 4 of each category (one per batch) so the circle stays readable
+    const seen = new Set(), per = {};
+    return V.filter(v => !seen.has(v.batch) && (per[v.cat] = (per[v.cat] || 0) + 1) <= 4 && seen.add(v.batch));
   }
 
   // ---------- orbit ----------
@@ -79,17 +81,18 @@
     const sides = [items.slice(0, half), items.slice(half)];
     const perSide = Math.max(sides[0].length, 1);
     const R = Math.max(250, Math.min(520, perSide * 56 / 1.8));
-    orbit.style.setProperty('--d', R * 2 + 'px');
+    const Rx = Math.max(200, Math.min(R, orbit.clientWidth / 2 - 370)); // keep labels on screen
+    orbit.style.setProperty('--d', R * 2 + 'px'); orbit.style.setProperty('--dx', Rx * 2 + 'px');
     orbit.style.setProperty('--h', R * 2 + 100 + 'px');
     const W = orbit.clientWidth, cx = W / 2, cy = R + 50;
     sides.forEach((arr, s) => arr.forEach((v, i) => {
       const t = arr.length === 1 ? 0 : -0.9 + (1.8 * i) / (arr.length - 1);
-      const y = t * R, x = Math.sqrt(R * R - y * y) + 6;
+      const y = t * R, x = Rx * Math.sqrt(1 - (y / R) ** 2) + 6;
       const a = document.createElement('button');
       a.className = 'o-item' + (s === 0 ? ' left' : '');
       a.style.left = (s === 0 ? cx - x : cx + x) + 'px';
       a.style.top = cy + y + 'px';
-      a.innerHTML = `<span class="dot"></span><img src="${thumb(v)}" alt="" loading="lazy"><span>${esc(v.title)}</span><span class="tag">9:16</span>`;
+      a.innerHTML = `<span class="dot"></span><img src="${thumb(v)}" alt="" loading="lazy"><span class="t" title="${esc(v.title)}">${esc(v.title)}</span><span class="tag">9:16</span>`;
       a.onmouseenter = () => { orbit.querySelectorAll('.o-item.active').forEach(n => n.classList.remove('active')); a.classList.add('active'); showCenter(v); };
       a.onfocus = a.onmouseenter;
       a.onclick = () => open(v);
