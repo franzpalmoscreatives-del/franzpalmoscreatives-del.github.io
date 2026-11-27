@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Franz Palmos | AI Video Ads</title>
+<meta name="description" content="Realistic AI video ads for DTC and e-commerce brands. Talking heads, podcasts, animation, drama and product ads, edited to stop the scroll.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+
+<header class="nav-wrap">
+  <nav class="nav">
+    <a href="#top" class="logo"><span class="logo-mark">FP</span><span class="brand-name">Franz Palmos</span></a>
+    <ul class="nav-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a href="#contact" class="pill-btn">Let's Talk <span>↗</span></a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="badges"><span class="badge pr">Pr</span><span class="badge ae">Ae</span><span class="badge hf">AI</span></div>
+    <p class="eyebrow">Realistic AI video ads for Meta</p>
+    <h1>Less filming.<br><span class="grad">More winning ads.</span></h1>
+    <p class="lead">AI talking heads, podcasts, animation and story-driven ads for DTC and e-commerce brands. Edited to stop the scroll, made without reshoots.</p>
+    <div class="hero-cta">
+      <a href="#work" class="pill-btn big">See the Work <span>→</span></a>
+      <span class="stat"><b id="statCount">70+</b> ads delivered</span>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="featured">
+    <div class="featured-copy">
+      <p class="kicker">✦ BEHIND THE EDIT</p>
+      <h2>A full AI ad, start to finish.</h2>
+      <p class="muted">A real AI-made talking-head ad, cut the way it ran: AI presenter, cloned voice, AI B-roll and hand-timed captions.</p>
+      <div class="chips"><span>AI presenter</span><span>AI-cloned voice</span><span>AI B-roll</span><span>Hand-edited</span></div>
+    </div>
+    <div class="featured-player" id="featuredPlayer"></div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <!-- WORK -->
+  <section id="work" class="section">
+    <p class="kicker"><span class="num">01</span> ✦ WORK</p>
+    <h2 class="h-xl">Selected Work.</h2>
+    <p class="muted">Meta ads made with AI for DTC and e-commerce brands, all vertical 9:16.</p>
+
+    <div class="work-bar">
+      <div class="filters" id="filters"></div>
+      <div class="view-toggle" role="tablist">
+        <button data-view="orbit" class="on">Orbit</button>
+        <button data-view="wall">Wall</button>
+      </div>
+    </div>
+    <p class="hint" id="hint">Point at a name to preview it, click to play.</p>
+
+    <div class="orbit" id="orbit">
+      <div class="orbit-ring"></div>
+      <div class="orbit-center" id="orbitCenter">
+        <div class="orbit-empty">Hover a title</div>
+      </div>
+    </div>
+    <div class="wall" id="wall" hidden></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <p class="kicker"><span class="num">02</span> ✦ ABOUT</p>
+    <h2 class="h-xl">Hey, I'm <span class="grad">Franz</span>.</h2>
+    <p class="lead left">I help brands film less and win more.</p>
+    <div class="about-grid">
+      <article class="card"><span class="card-num">01</span><h3>All-in on AI video ads.</h3><p>I edit AI video ads every day for DTC and e-commerce brands, from first hook to final export.</p></article>
+      <article class="card"><span class="card-num">02</span><h3>Talking heads that look and sound real.</h3><p>Cloned voices, lip-synced presenters and podcast-style setups, cut to feel native in the feed.</p></article>
+      <article class="card"><span class="card-num">03</span><h3>Stories and animation that stop the scroll.</h3><p>Drama, storytelling, Pixar-style, skeleton and music-driven ads, paced to hold attention from the first second.</p></article>
+      <article class="card accent"><span class="card-num">04</span><h3>Less reshooting. More winning.</h3><p>Multiple hooks and variations per concept, so you can test more ads without booking another shoot.</p></article>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools" class="section">
+    <p class="kicker"><span class="num">03</span> ✦ TOOLS</p>
+    <h2 class="h-xl">The Stack.</h2>
+    <p class="muted">Editing software and AI production tools, used together on every project.</p>
+    <div class="tools" id="tools-list"></div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="section">
+    <p class="kicker"><span class="num">04</span> ✦ PROCESS</p>
+    <h2 class="h-xl">Here's How It Works.</h2>
+    <p class="muted">Fast turnarounds and a steady stream of new ads: AI does the heavy lifting, hand-edited craft makes it look real.</p>
+    <ol class="steps">
+      <li><span class="step-n">01</span><div><h3>Inquiry</h3><p>Send your brief: a script, a product link, or just a reference ad is enough. I ask what's missing and get back to you.</p></div></li>
+      <li><span class="step-n">02</span><div><h3>Scope &amp; Quote</h3><p>I send a timeline and quote. You approve it.</p></div></li>
+      <li class="sprint"><span class="step-n">03</span><div><h3>Edit Sprint</h3><p>No shoot, no crew, no waiting on talent.</p>
+        <div class="sprint-grid">
+          <div><b>Script &amp; voice</b><span>Voices that sound like your host or brand</span></div>
+          <div><b>Generate the scenes</b><span>Presenters, actors and B-roll, no film crew</span></div>
+          <div><b>Edit, pace &amp; sound</b><span>Hooks, captions, music and pacing that hold attention</span></div>
+          <div><b>Upscale &amp; polish</b><span>Sharp, ready to run on Meta</span></div>
+        </div></div></li>
+      <li><span class="step-n">04</span><div><h3>Revisions</h3><p>Share feedback on pacing, hooks and story. Rounds until it feels right.</p></div></li>
+      <li><span class="step-n">05</span><div><h3>Delivery</h3><p>Final files in your specs, ready to publish and test.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <p class="kicker"><span class="num">05</span> ✦ CONTACT</p>
+    <h2 class="h-xxl">Let's make your next <span class="grad">winning ad.</span></h2>
+    <div class="contact-btns" id="contactBtns"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>© <span id="yr"></span> Franz Palmos · AI Video Editor</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<!-- PLAYER MODAL -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="Close">✕</button>
+    <div class="modal-frame" id="modalFrame"></div>
+    <div class="modal-meta"><b id="modalTitle"></b><span id="modalCat"></span></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
