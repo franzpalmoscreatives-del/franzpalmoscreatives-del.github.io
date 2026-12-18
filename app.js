@@ -64,9 +64,9 @@
   function list() {
     if (cat !== 'All') return V.filter(v => v.cat === cat);
     if (view === 'wall') return V;
-    // Orbit "All": the first 4 of each category (one per batch) so the circle stays readable
-    const seen = new Set(), per = {};
-    return V.filter(v => !seen.has(v.batch) && (per[v.cat] = (per[v.cat] || 0) + 1) <= 4 && seen.add(v.batch));
+    // Orbit "All": up to 7 of the top categories and 4 of the rest (one per batch) so the circle stays readable
+    const seen = new Set(), per = {}, TOP = ['AI Drama & Story', 'AI Animation', 'AI Music Ads'];
+    return V.filter(v => !seen.has(v.batch) && (per[v.cat] = (per[v.cat] || 0) + 1) <= (TOP.includes(v.cat) ? 7 : 4) && seen.add(v.batch));
   }
 
   // ---------- orbit ----------

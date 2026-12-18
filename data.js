@@ -11,7 +11,7 @@ window.SITE = {
 };
 
 // Order here = order on the site. People/product ads (UGC, transformation, B-roll, talking heads) go last.
-window.CATEGORIES = ["AI Drama & Story", "AI Animation", "AI Music Ads", "AI Podcast", "AI UGC", "AI Transformation", "AI Product & B-roll", "AI Talking Heads"];
+window.CATEGORIES = ["AI Drama & Story", "AI Animation", "AI Podcast", "AI Music Ads", "AI UGC", "AI Transformation", "AI Product & B-roll", "AI Talking Heads"];
 
 // Videos with src play from this site; the rest play from Google Drive.
 window.VIDEOS = [
@@ -19,8 +19,9 @@ window.VIDEOS = [
   { id: "D02", title: "Drama Ad: The Root Canal", cat: "AI Drama & Story", batch: "Drama02", src: "assets/videos/D02.mp4" },
   { id: "D03", title: "Drama Ad: The Hygienist's Chart", cat: "AI Drama & Story", batch: "Drama03", src: "assets/videos/D03.mp4" },
   { id: "B123H2", title: "Pixar Story: 50% Bone Loss", cat: "AI Animation", batch: "B123", src: "assets/videos/B123H2.mp4" },
+  { id: "B379", title: "Pixar Ad: The Dermatologist's Routine", cat: "AI Animation", batch: "B379", src: "assets/videos/B379.mp4" },
+  { id: "B368", title: "Animated Ad: The Bottle Podcast", cat: "AI Animation", batch: "B368", src: "assets/videos/B368.mp4" },
   { id: "B161", title: "Story Ad: Her Money and Her Fame", cat: "AI Drama & Story", batch: "B161", src: "assets/videos/B161.mp4" },
-  { id: "B169", title: "Story Ad: The Monaco Secret", cat: "AI Drama & Story", batch: "B169", src: "assets/videos/B169.mp4" },
   { id: "B168", title: "Drama Ad: The Nurse", cat: "AI Drama & Story", batch: "B168", src: "assets/videos/B168.mp4" },
   { id: "B178", title: "Drama Ad: The Café", cat: "AI Drama & Story", batch: "B178", src: "assets/videos/B178.mp4" },
   { id: "B211", title: "Story Ad: Mom at 52", cat: "AI Drama & Story", batch: "B211", src: "assets/videos/B211.mp4" },
@@ -80,16 +81,19 @@ window.VIDEOS = [
   { id: "1RfyXdD6wPl9pbZAXM5sX3U_t0oXkmwcm", title: "VO + B-roll Ad 04", cat: "AI Product & B-roll", batch: "B298" },
   { id: "1eZAgrwaaEdhEHuM5529be6t0Kc4bCNtr", title: "VO + B-roll Ad 05", cat: "AI Product & B-roll", batch: "B298" },
   { id: "1SDV6_TXTJazeUseTvCLRuiLEHrfwSOfi", title: "VO + B-roll Ad 06", cat: "AI Product & B-roll", batch: "B298" },
-  { id: "1ZXgwNVPwmTyPnb_s-zAcnJQLSg6-m_7d", title: "AI Music Ad 01", cat: "AI Music Ads", batch: "SUNO" },
-  { id: "1ItfwdIEVHYF2UhADn8_GQPJKIoGX162S", title: "AI Music Ad 02", cat: "AI Music Ads", batch: "SUNO" },
-  { id: "1M-zDxeofyjsvd9HLipp4FQ3eYkA0TM2L", title: "AI Music Ad 03", cat: "AI Music Ads", batch: "SUNO" },
+  { id: "1ZXgwNVPwmTyPnb_s-zAcnJQLSg6-m_7d", title: "AI Music Ad 01", cat: "AI Music Ads", batch: "SUNO1", src: "assets/videos/1ZXgwNVPwmTyPnb_s-zAcnJQLSg6-m_7d.mp4" },
+  { id: "1ItfwdIEVHYF2UhADn8_GQPJKIoGX162S", title: "AI Music Ad 02", cat: "AI Music Ads", batch: "SUNO2", src: "assets/videos/1ItfwdIEVHYF2UhADn8_GQPJKIoGX162S.mp4" },
+  { id: "1M-zDxeofyjsvd9HLipp4FQ3eYkA0TM2L", title: "AI Music Ad 03", cat: "AI Music Ads", batch: "SUNO3", src: "assets/videos/1M-zDxeofyjsvd9HLipp4FQ3eYkA0TM2L.mp4" },
+  { id: "11M7iq-B0nZjItf-pDk51LTVMFh6_m9_8", title: "AI Music Ad 10", cat: "AI Music Ads", batch: "B338", src: "assets/videos/11M7iq-B0nZjItf-pDk51LTVMFh6_m9_8.mp4" },
+  { id: "B357", title: "Pixar Song Ad: The Chalet", cat: "AI Music Ads", batch: "B357", src: "assets/videos/B357.mp4" },
+  { id: "B358", title: "Pixar Song Ad: The Housekeeper", cat: "AI Music Ads", batch: "B358", src: "assets/videos/B358.mp4" },
+  { id: "B362", title: "Pixar Song Ad: Her Glow", cat: "AI Music Ads", batch: "B362", src: "assets/videos/B362.mp4" },
   { id: "1G_IXWSO91swsJ6Br2wTA_nxNZ_pgyxpg", title: "AI Music Ad 04", cat: "AI Music Ads", batch: "B267" },
   { id: "1qCY2LV3tQzgiLthTQzixJu11AWHQfRgF", title: "AI Music Ad 05", cat: "AI Music Ads", batch: "B267" },
   { id: "1Oc7qrNN8MWFkH_ZvEUHVSJqA00Xz8C2t", title: "AI Music Ad 06", cat: "AI Music Ads", batch: "B267" },
   { id: "1lIg24zbvLB3-Gghw6RLS8TJa2k6Gi3Hp", title: "AI Music Ad 07", cat: "AI Music Ads", batch: "B267" },
   { id: "1iKXAu0-dyIYoiKNQ5h2LAaZQAkeDaLQE", title: "AI Music Ad 08", cat: "AI Music Ads", batch: "B267" },
   { id: "1KoIFgdq6Uo9nAnntYfr3U_SuT9dM2o4E", title: "AI Music Ad 09", cat: "AI Music Ads", batch: "B267" },
-  { id: "11M7iq-B0nZjItf-pDk51LTVMFh6_m9_8", title: "AI Music Ad 10", cat: "AI Music Ads", batch: "B338" },
   { id: "B282", title: "Talking Head: The Surgical Tech", cat: "AI Talking Heads", batch: "B282", src: "assets/videos/B282.mp4" },
   { id: "1CnhZ2DbXbFhuYxlcIuzwis953DXNJbwe", title: "Talking Head Ad 01", cat: "AI Talking Heads", batch: "B90" },
   { id: "1QLJeeocjBx7DSm-_HOoqzovqASCb3JU6", title: "Talking Head Ad 02", cat: "AI Talking Heads", batch: "B90" },
