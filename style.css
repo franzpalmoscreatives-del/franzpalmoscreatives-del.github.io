@@ -110,6 +110,18 @@ h1{font-size:clamp(44px,8vw,96px);line-height:1;letter-spacing:-.04em;font-weigh
 .tile .pl{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.9);color:#111;display:grid;place-items:center;font-size:12px;opacity:0;transition:.2s}
 .tile:hover .pl{opacity:1}
 
+/* RESULTS */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.stat-card{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:22px}
+.stat-card b{display:block;font-size:34px;letter-spacing:-.03em;color:var(--accent)}
+.stat-card span{color:var(--muted);font-size:14px}
+.proofs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.proof{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#141311;transition:transform .2s}
+.proof:hover{transform:translateY(-3px)}
+.proof.wide{grid-column:1/-1}
+.proof img{display:block;width:100%;height:auto}
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.proofs{grid-template-columns:1fr}}
+
 /* ABOUT */
 .about-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:40px}
 .card{border:1px solid var(--line);background:var(--card);border-radius:24px;padding:30px}
