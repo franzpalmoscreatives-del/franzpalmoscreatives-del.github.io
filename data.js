@@ -10,8 +10,8 @@ window.SITE = {
   driveFolder: "https://drive.google.com/drive/folders/14VmoUMkNyQSZ99EXYaWv7PMmD-n4GNaa"
 };
 
-// Order here = order on the site. People/product ads (UGC, transformation, B-roll, talking heads) go last.
-window.CATEGORIES = ["AI Drama & Story", "AI Animation", "AI Podcast", "AI Music Ads", "AI UGC", "AI Transformation", "AI Product & B-roll", "AI Talking Heads"];
+// Order here = order on the site: dramas first, then Pixar-style animation; UGC goes last.
+window.CATEGORIES = ["AI Drama & Story", "AI Animation", "AI Podcast", "AI Music Ads", "AI Transformation", "AI Product & B-roll", "AI Talking Heads", "AI UGC"];
 
 // Videos with src play from this site; the rest play from Google Drive.
 window.VIDEOS = [
@@ -19,7 +19,6 @@ window.VIDEOS = [
   { id: "D03", title: "Drama Ad: The Hygienist's Chart", cat: "AI Drama & Story", batch: "Drama03", src: "assets/videos/D03.mp4" },
   { id: "B123H2", title: "Pixar Story: 50% Bone Loss", cat: "AI Animation", batch: "B123", src: "assets/videos/B123H2.mp4" },
   { id: "B379", title: "Pixar Ad: The Dermatologist's Routine", cat: "AI Animation", batch: "B379", src: "assets/videos/B379.mp4" },
-  { id: "B368", title: "Animated Ad: The Bottle Podcast", cat: "AI Animation", batch: "B368", src: "assets/videos/B368.mp4" },
   { id: "B161", title: "Story Ad: Her Money and Her Fame", cat: "AI Drama & Story", batch: "B161", src: "assets/videos/B161.mp4" },
   { id: "B168", title: "Drama Ad: The Nurse", cat: "AI Drama & Story", batch: "B168", src: "assets/videos/B168.mp4" },
   { id: "B178", title: "Drama Ad: The Café", cat: "AI Drama & Story", batch: "B178", src: "assets/videos/B178.mp4", last: true },
@@ -33,12 +32,13 @@ window.VIDEOS = [
   { id: "B257", title: "Pixar Story: His Wife Told Me", cat: "AI Animation", batch: "B257", src: "assets/videos/B257.mp4" },
   { id: "B265", title: "Pixar Ad: In Your 20s and 30s", cat: "AI Animation", batch: "B265", src: "assets/videos/B265.mp4" },
   { id: "B292", title: "Pixar Ad: How Is Your Hair", cat: "AI Animation", batch: "B292", src: "assets/videos/B292.mp4" },
-  { id: "B207", title: "Skeleton Doctor Ad", cat: "AI Animation", batch: "B207", src: "assets/videos/B207.mp4" },
   { id: "1bq8eU1rqAT7satbnaYHeTiVE1lEakaz6", title: "Pixar-Style Ad 01", cat: "AI Animation", batch: "B106", src: "assets/videos/1bq8eU1rqAT7satbnaYHeTiVE1lEakaz6.mp4" },
   { id: "1rRML51CxzbSrx87HNA4AxlFp_KPiUplM", title: "Pixar-Style Ad 02", cat: "AI Animation", batch: "B106", src: "assets/videos/1rRML51CxzbSrx87HNA4AxlFp_KPiUplM.mp4" },
   { id: "1VUqkS1PLbp1hAbxsshJ42v2GtT1H8GwL", title: "Pixar-Style Ad 03", cat: "AI Animation", batch: "B106", src: "assets/videos/1VUqkS1PLbp1hAbxsshJ42v2GtT1H8GwL.mp4" },
   { id: "1qy3hER4qHZ3gNhn2Yg_frnNT4yPzAywe", title: "Pixar-Style Ad 05", cat: "AI Animation", batch: "B263", src: "assets/videos/1qy3hER4qHZ3gNhn2Yg_frnNT4yPzAywe.mp4" },
   { id: "19gfPlLCDbK7GRZQTirgPQcJ_NKDDl_7K", title: "Pixar-Style Ad 06", cat: "AI Animation", batch: "B263", src: "assets/videos/19gfPlLCDbK7GRZQTirgPQcJ_NKDDl_7K.mp4" },
+  { id: "B368", title: "Animated Ad: The Bottle Podcast", cat: "AI Animation", batch: "B368", src: "assets/videos/B368.mp4" },
+  { id: "B207", title: "Skeleton Doctor Ad", cat: "AI Animation", batch: "B207", src: "assets/videos/B207.mp4" },
   { id: "1UEUPeglrcNzcyrzuwnpLtXmMkc1Ix0R5", title: "AI Skeleton Ad 01", cat: "AI Animation", batch: "Skeleton", src: "assets/videos/1UEUPeglrcNzcyrzuwnpLtXmMkc1Ix0R5.mp4" },
   { id: "11qDWuI6hVQNfBuGwqUZ6yYFTk6OJG6gq", title: "AI Dog Ad 01", cat: "AI Animation", batch: "Dog", src: "assets/videos/11qDWuI6hVQNfBuGwqUZ6yYFTk6OJG6gq.mp4" },
   { id: "1-N1ZiMOtnit2Fw4Wrt-yWj3zzEBzAeTI", title: "Parvo Protect Ad 01", cat: "AI Animation", batch: "Dog", src: "assets/videos/1-N1ZiMOtnit2Fw4Wrt-yWj3zzEBzAeTI.mp4" },
