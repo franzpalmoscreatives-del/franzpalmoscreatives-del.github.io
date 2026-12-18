@@ -79,8 +79,8 @@
   }
   function renderOrbit(items) {
     orbit.querySelectorAll('.o-item').forEach(n => n.remove());
-    const half = Math.ceil(items.length / 2);
-    const sides = [items.slice(0, half), items.slice(half)];
+    // fill row by row (left, right, left, right...) so the list order reads top to bottom
+    const sides = [items.filter((_, i) => i % 2 === 0), items.filter((_, i) => i % 2 === 1)];
     const perSide = Math.max(sides[0].length, 1);
     const R = Math.max(250, Math.min(520, perSide * 56 / 1.8));
     const Rx = Math.max(200, Math.min(R, orbit.clientWidth / 2 - 370)); // keep labels on screen
