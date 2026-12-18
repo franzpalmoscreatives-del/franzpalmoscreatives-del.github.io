@@ -1,6 +1,7 @@
 (() => {
   const S = window.SITE, V = window.VIDEOS, CATS = window.CATEGORIES;
-  V.sort((a, b) => CATS.indexOf(a.cat) - CATS.indexOf(b.cat)); // keep the category order from data.js
+  // keep the category order from data.js; videos marked last: true go at the very end
+  V.sort((a, b) => (!!a.last - !!b.last) || (CATS.indexOf(a.cat) - CATS.indexOf(b.cat)));
   const $ = s => document.querySelector(s);
   const thumb = v => `assets/thumbs/${v.id}.jpg`;
   const player = v => v.src
@@ -66,7 +67,7 @@
     if (view === 'wall') return V;
     // Orbit "All": up to 7 of the top categories and 4 of the rest (one per batch) so the circle stays readable
     const seen = new Set(), per = {}, TOP = ['AI Drama & Story', 'AI Animation', 'AI Music Ads'];
-    return V.filter(v => !seen.has(v.batch) && (per[v.cat] = (per[v.cat] || 0) + 1) <= (TOP.includes(v.cat) ? 7 : 4) && seen.add(v.batch));
+    return V.filter(v => !seen.has(v.batch) && (v.last || (per[v.cat] = (per[v.cat] || 0) + 1) <= (TOP.includes(v.cat) ? 7 : 4)) && seen.add(v.batch));
   }
 
   // ---------- orbit ----------

@@ -16,7 +16,6 @@ window.CATEGORIES = ["AI Drama & Story", "AI Animation", "AI Podcast", "AI Music
 // Videos with src play from this site; the rest play from Google Drive.
 window.VIDEOS = [
   { id: "131gpBrxQ2N5wH4T4a3MGkRlhyGSc4zhn", title: "Pixar-Style Ad 04", cat: "AI Animation", batch: "B263", featured: true, src: "assets/videos/131gpBrxQ2N5wH4T4a3MGkRlhyGSc4zhn.mp4" },
-  { id: "D02", title: "Drama Ad: The Root Canal", cat: "AI Drama & Story", batch: "Drama02", src: "assets/videos/D02.mp4" },
   { id: "D03", title: "Drama Ad: The Hygienist's Chart", cat: "AI Drama & Story", batch: "Drama03", src: "assets/videos/D03.mp4" },
   { id: "B123H2", title: "Pixar Story: 50% Bone Loss", cat: "AI Animation", batch: "B123", src: "assets/videos/B123H2.mp4" },
   { id: "B379", title: "Pixar Ad: The Dermatologist's Routine", cat: "AI Animation", batch: "B379", src: "assets/videos/B379.mp4" },
@@ -24,8 +23,8 @@ window.VIDEOS = [
   { id: "B161", title: "Story Ad: Her Money and Her Fame", cat: "AI Drama & Story", batch: "B161", src: "assets/videos/B161.mp4" },
   { id: "B168", title: "Drama Ad: The Nurse", cat: "AI Drama & Story", batch: "B168", src: "assets/videos/B168.mp4" },
   { id: "B178", title: "Drama Ad: The Café", cat: "AI Drama & Story", batch: "B178", src: "assets/videos/B178.mp4" },
-  { id: "B211", title: "Story Ad: Mom at 52", cat: "AI Drama & Story", batch: "B211", src: "assets/videos/B211.mp4" },
-  { id: "B268", title: "Historical Story: The Korean Village", cat: "AI Drama & Story", batch: "B268", src: "assets/videos/B268.mp4" },
+  { id: "B211", title: "Story Ad: Mom at 52", cat: "AI Drama & Story", batch: "B211", src: "assets/videos/B211.mp4", last: true },
+  { id: "B268", title: "Historical Story: The Korean Village", cat: "AI Drama & Story", batch: "B268", src: "assets/videos/B268.mp4", last: true },
   { id: "B97", title: "Skit: My Friend Was Like", cat: "AI Drama & Story", batch: "B97", src: "assets/videos/B97.mp4" },
   { id: "1BfE60fy_K4Dhai_UCCuPykWgjJ5_1Y6T", title: "Drama Movie-Style Ad 01", cat: "AI Drama & Story", batch: "Drama", src: "assets/videos/B168.mp4" },
   { id: "1_T332zFLByxvPJxk342uD6HLzlyS0rkk", title: "Storytelling Ad 01", cat: "AI Drama & Story", batch: "Story", src: "assets/videos/B97.mp4" },
