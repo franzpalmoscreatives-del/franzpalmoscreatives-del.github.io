@@ -10,7 +10,8 @@ window.SITE = {
   driveFolder: "https://drive.google.com/drive/folders/14VmoUMkNyQSZ99EXYaWv7PMmD-n4GNaa"
 };
 
-window.CATEGORIES = ["AI Drama & Story", "AI Animation", "AI UGC", "AI Podcast", "AI Transformation", "AI Product & B-roll", "AI Music Ads", "AI Talking Heads"];
+// Order here = order on the site. People/product ads (UGC, transformation, B-roll, talking heads) go last.
+window.CATEGORIES = ["AI Drama & Story", "AI Animation", "AI Music Ads", "AI Podcast", "AI UGC", "AI Transformation", "AI Product & B-roll", "AI Talking Heads"];
 
 // Videos with src play from this site; the rest play from Google Drive.
 window.VIDEOS = [

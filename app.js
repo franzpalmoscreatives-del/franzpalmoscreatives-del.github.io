@@ -1,5 +1,6 @@
 (() => {
   const S = window.SITE, V = window.VIDEOS, CATS = window.CATEGORIES;
+  V.sort((a, b) => CATS.indexOf(a.cat) - CATS.indexOf(b.cat)); // keep the category order from data.js
   const $ = s => document.querySelector(s);
   const thumb = v => `assets/thumbs/${v.id}.jpg`;
   const player = v => v.src
