@@ -16,6 +16,7 @@ window.CATEGORIES = ["AI Drama & Story", "AI Animation", "AI Podcast", "AI Music
 // Videos with src play from this site; the rest play from Google Drive.
 window.VIDEOS = [
   { id: "131gpBrxQ2N5wH4T4a3MGkRlhyGSc4zhn", title: "Pixar-Style Ad 04", cat: "AI Animation", batch: "B263", featured: true, src: "assets/videos/131gpBrxQ2N5wH4T4a3MGkRlhyGSc4zhn.mp4" },
+  { id: "SC5800", title: "Drama Ad: Marcus, Wake Up", cat: "AI Drama & Story", batch: "SC5800", src: "assets/videos/SC5800.mp4" },
   { id: "D03", title: "Drama Ad: The Hygienist's Chart", cat: "AI Drama & Story", batch: "Drama03", src: "assets/videos/D03.mp4" },
   { id: "B123H2", title: "Pixar Story: 50% Bone Loss", cat: "AI Animation", batch: "B123", src: "assets/videos/B123H2.mp4" },
   { id: "B379", title: "Pixar Ad: The Dermatologist's Routine", cat: "AI Animation", batch: "B379", src: "assets/videos/B379.mp4" },
